@@ -1,0 +1,52 @@
+{
+  "data_accessed_utc": "2026-12-02",
+  "data_source": "NASA Exoplanet Archive KOI cumulative table (DOI 10.26133/NEA4)",
+  "source_commit": "5c55766a275ec56b1219a60680e7a5d54d145257",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 python evaluate.py --download --cluster",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "metrics": {
+    "confirmed": 2748,
+    "false_positive": 4839,
+    "train_rows": 6068,
+    "test_rows": 1519,
+    "train_stars": 5306,
+    "test_stars": 1335,
+    "knn_parameters": {
+      "kneighborsclassifier__n_neighbors": 7,
+      "kneighborsclassifier__p": 1
+    },
+    "knn_train_cv_macro_f1": 0.8507251409427093,
+    "holdout": {
+      "Most frequent": {
+        "accuracy": 0.6379196840026333,
+        "macro_f1": 0.3894694533762058,
+        "roc_auc": 0.5
+      },
+      "Logistic regression": {
+        "accuracy": 0.847267939433838,
+        "macro_f1": 0.8366660610532483,
+        "roc_auc": 0.9101247771836007
+      },
+      "K-nearest neighbors": {
+        "accuracy": 0.8676761026991442,
+        "macro_f1": 0.8603462447461574,
+        "roc_auc": 0.9307233323951591
+      }
+    },
+    "dataset_sha256": "8c3665abd8b607aecaee5491922ed4d10c74df98be680a0e157a8967c232ac7c",
+    "train_silhouette": {
+      "2": 0.5577471002325227,
+      "3": 0.4313373245682942,
+      "4": 0.33167387624813693,
+      "5": 0.2179845677305616,
+      "6": 0.1672331897844824
+    }
+  }
+}
